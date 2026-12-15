@@ -48,14 +48,15 @@ dns:
 proxies:
   - type: anytls
     name: ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com
-    server: rtifgjdr.df6h451rh.xin
+    server: a54ge.df6h451rh.xin
     port: 443
-    password: 2902c46c8493
+    password: 0324fbc29561
     udp: true
     tls: true
     servername: docs.microsoft.com
     sni: docs.microsoft.com
     skip-cert-verify: false
+    client-fingerprint: chrome
   - type: anytls
     name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com
     server: ibsdsf.df6h451rh.xin
@@ -83,204 +84,8 @@ proxies:
       headers:
         Host: notls.lukongtou.eu.org
   - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com
-    server: 202.50.253.72
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
     name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com
-    server: 202.50.253.81
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (2)
-    server: 202.50.253.18
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (3)
-    server: 202.50.253.63
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: anytls
-    name: ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
-    server: sdf65h46wr.df6h451rh.xin
-    port: 443
-    password: 0324fbc29561
-    udp: true
-    tls: true
-    servername: images.ctfassets.net
-    sni: images.ctfassets.net
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (4)
-    server: 202.50.253.36
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
-    server: 202.50.253.90
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
-    server: 202.50.253.72
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (5)
-    server: 202.50.253.63
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
-    server: 202.50.253.27
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
-    server: 202.50.253.90
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
     server: 202.50.253.99
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (6)
-    server: 202.50.253.99
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
-    server: 202.50.253.99
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
-    server: 202.50.253.90
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (7)
-    server: 202.50.253.45
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
-    server: 202.50.253.90
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (8)
-    server: 202.50.253.36
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: vless
-    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
-    server: 104.21.70.21
-    port: 8080
-    uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-    udp: true
-    tls: false
-    servername: xstack.mahanfixe.workers.dev
-    sni: xstack.mahanfixe.workers.dev
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /xiron
-      headers:
-        Host: xstack.mahanfixe.workers.dev
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (9)
-    server: 202.50.253.72
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
-    server: 202.50.253.72
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
-    server: 202.50.253.81
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -298,7 +103,7 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (2)
-    server: 202.50.253.63
+    server: 202.50.253.72
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -306,7 +111,88 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (10)
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (2)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (3)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (4)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (5)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (6)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (7)
     server: 202.50.253.54
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -315,7 +201,43 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (8)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (9)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (10)
     server: 202.50.253.18
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -325,7 +247,7 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: â�“æœªçŸ¥ä¸¨yoyapai.com (11)
-    server: 202.50.253.36
+    server: 202.50.253.99
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -334,16 +256,7 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: â�“æœªçŸ¥ä¸¨yoyapai.com (12)
-    server: 202.50.253.27
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
-    server: 202.50.253.63
+    server: 202.50.253.36
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -352,15 +265,6 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: â�“æœªçŸ¥ä¸¨yoyapai.com (13)
-    server: 202.50.253.18
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
     server: 202.50.253.36
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -370,125 +274,6 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: â�“æœªçŸ¥ä¸¨yoyapai.com (14)
-    server: 202.50.253.45
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (15)
-    server: 202.50.253.81
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (16)
-    server: 202.50.253.36
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (17)
-    server: 202.50.253.81
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (18)
-    server: 202.50.253.36
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (19)
-    server: 202.50.253.45
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (20)
-    server: 202.50.253.18
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (21)
-    server: 202.50.253.99
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
-    server: 202.50.253.36
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (22)
-    server: 202.50.253.81
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: anytls
-    name: ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
-    server: a54ge.df6h451rh.xin
-    port: 443
-    password: 0324fbc29561
-    udp: true
-    tls: true
-    servername: docs.microsoft.com
-    sni: docs.microsoft.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (23)
-    server: 202.50.253.45
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
-    server: 202.50.253.72
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (24)
     server: 202.50.253.63
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -497,8 +282,8 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
-    server: 202.50.253.72
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
+    server: 202.50.253.63
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -506,7 +291,7 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (25)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (15)
     server: 202.50.253.90
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -515,44 +300,8 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (4)
-    server: 202.50.253.45
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
-    server: 202.50.253.54
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (26)
-    server: 202.50.253.18
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (27)
-    server: 202.50.253.72
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
-    server: 202.50.253.72
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (16)
+    server: 202.50.253.81
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -569,7 +318,52 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (16)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (17)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (18)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (19)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (20)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
     server: 202.50.253.27
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -578,7 +372,52 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (17)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (21)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (22)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (23)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
     server: 202.50.253.99
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -587,7 +426,79 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (24)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (25)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (4)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (26)
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
     server: 202.50.253.54
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -595,17 +506,42 @@ proxies:
     udp: true
     tls: false
     skip-cert-verify: false
-  - type: anytls
-    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
-    server: 5641sdds.df6h451rh.xin
-    port: 443
-    password: 0324fbc29561
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (27)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
     udp: true
-    tls: true
-    servername: images.ctfassets.net
-    sni: images.ctfassets.net
+    tls: false
     skip-cert-verify: false
-    client-fingerprint: chrome
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (16)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (17)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
   - type: ss
     name: â�“æœªçŸ¥ä¸¨yoyapai.com (28)
     server: 202.50.253.27
@@ -616,7 +552,34 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
     name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (19)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (29)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (30)
     server: 202.50.253.45
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -626,25 +589,7 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
-    server: 202.50.253.72
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (29)
-    server: 202.50.253.18
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (30)
-    server: 202.50.253.72
+    server: 202.50.253.36
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -653,51 +598,6 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: â�“æœªçŸ¥ä¸¨yoyapai.com (31)
-    server: 202.50.253.81
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (32)
-    server: 202.50.253.27
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (33)
-    server: 202.50.253.54
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
-    server: 202.50.253.63
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (22)
-    server: 202.50.253.90
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (34)
     server: 202.50.253.72
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -706,8 +606,35 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (35)
-    server: 202.50.253.63
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (32)
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (33)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
+    server: 202.50.253.72
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -715,17 +642,26 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: anytls
-    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
-    server: ibsdsf.df6h451rh.xin
+    name: ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
+    server: sdf65h46wr.df6h451rh.xin
     port: 443
-    password: 2902c46c8493
+    password: 0324fbc29561
     udp: true
     tls: true
-    servername: docs.microsoft.com
-    sni: docs.microsoft.com
+    servername: images.ctfassets.net
+    sni: images.ctfassets.net
     skip-cert-verify: false
   - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (36)
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (22)
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (34)
     server: 202.50.253.27
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -744,51 +680,6 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (24)
-    server: 202.50.253.36
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (25)
-    server: 202.50.253.45
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (37)
-    server: 202.50.253.27
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (26)
-    server: 202.50.253.45
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (27)
-    server: 202.50.253.90
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (38)
     server: 202.50.253.72
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -797,7 +688,16 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (39)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (35)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (25)
     server: 202.50.253.90
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -805,62 +705,80 @@ proxies:
     udp: true
     tls: false
     skip-cert-verify: false
-  - type: vless
-    name: ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
-    server: 196.196.148.85
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (26)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (36)
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (37)
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (27)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: anytls
+    name: ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
+    server: rtifgjdr.df6h451rh.xin
     port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    password: 2902c46c8493
     udp: true
     tls: true
-    servername: 5d0319t.nl7.h1clayd.click
-    sni: 5d0319t.nl7.h1clayd.click
+    servername: docs.microsoft.com
+    sni: docs.microsoft.com
     skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-      short-id: 361d0dd59c70516f
-  - type: vless
-    name: ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
-    server: 196.196.148.85
+  - type: anytls
+    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
+    server: ibsdsf.df6h451rh.xin
     port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    password: 2902c46c8493
     udp: true
     tls: true
-    servername: 5d0319t.nl7.h1clayd.click
-    sni: 5d0319t.nl7.h1clayd.click
+    servername: docs.microsoft.com
+    sni: docs.microsoft.com
     skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-      short-id: 361d0dd59c70516f
-  - type: vless
-    name: ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
-    server: 196.196.148.85
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (38)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
     udp: true
-    tls: true
-    servername: 5d0319t.nl7.h1clayd.click
-    sni: 5d0319t.nl7.h1clayd.click
+    tls: false
     skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-      short-id: 361d0dd59c70516f
-  - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (40)
-    server: 104.17.136.102
-    port: 2087
-    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  - type: ss
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (39)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
     udp: true
-    tls: true
+    tls: false
     skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: rezanoori4295.pages.dev
   - type: ss
     name: ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (28)
     server: 202.50.253.54
@@ -871,8 +789,8 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (41)
-    server: 202.50.253.72
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (40)
+    server: 202.50.253.99
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -1000,7 +918,7 @@ proxies:
     ws-opts:
       path: /assignment
   - type: trojan
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (42)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (41)
     server: 104.18.152.108
     port: 443
     password: humanity
@@ -1183,7 +1101,7 @@ proxies:
       host: frfx.pafaktalaei.ir
       mode: auto
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (43)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (42)
     server: dey.lnmarketplace.net
     port: 443
     uuid: 3536e1fa-0850-44d1-b123-925ce12476cf
@@ -1233,7 +1151,7 @@ proxies:
       path: /kavir
       mode: stream-one
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (44)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (43)
     server: jp.sofast.live
     port: 52683
     uuid: 399b6b23-cc40-4831-a494-61948e2df133
@@ -1573,7 +1491,7 @@ proxies:
       headers:
         Host: d2e1v87ko56lyw.cloudfront.net:assets.opensignal.com
   - type: vless
-    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (4)
+    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
     server: 91.193.58.209
     port: 80
     uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
@@ -1586,7 +1504,7 @@ proxies:
       headers:
         Host: twilight-poetry-2bfe.218-699.workers.dev
   - type: vless
-    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (5)
+    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (4)
     server: 91.193.58.197
     port: 80
     uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
@@ -1599,7 +1517,7 @@ proxies:
       headers:
         Host: twilight-poetry-2bfe.218-699.workers.dev
   - type: vless
-    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
+    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (5)
     server: 91.193.58.179
     port: 80
     uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
@@ -2015,6 +1933,48 @@ proxies:
     grpc-opts:
       grpc-service-name: TunService
   - type: vless
+    name: ğŸ‡ºğŸ‡¸ç¾�åœ‹ä¸¨yoyapai.com
+    server: 94.124.119.187
+    port: 16565
+    uuid: 8a3756ec-179b-48fe-b861-27c0287710ae
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: yulife.com
+    sni: yulife.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JqblL-dYqxHH3pAju89x3OkXlBQ8k5LzO2Yoadi8ylk
+      short-id: 373e14d458
+  - type: vless
+    name: ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com
+    server: 104.171.136.112
+    port: 2200
+    uuid: bee21918-0933-430c-904b-c941b92256ba
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /v1
+  - type: vless
+    name: ğŸ‡¸ğŸ‡ªç‘�å…¸ä¸¨yoyapai.com
+    server: 193.232.178.149
+    port: 8443
+    uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+    udp: true
+    tls: true
+    servername: edge.yzkvm.top
+    sni: edge.yzkvm.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: edge.yzkvm.top
+  - type: vless
     name: ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
     server: 185.136.12.190
     port: 443
@@ -2033,7 +1993,7 @@ proxies:
       host: deu683.lackerdeu.org
       mode: auto
   - type: vless
-    name: ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com
+    name: ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com (2)
     server: 47.82.120.47
     port: 43630
     uuid: 01a95af3-a2f6-453e-9f88-b2fc011627cc
@@ -2136,7 +2096,7 @@ proxies:
       public-key: W24D31y_1ZaASX1bq3d85DQaQd_3NcJQCvg1wmCn-Uo
       short-id: e852dc
   - type: vless
-    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
+    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
     server: 155.46.167.30
     port: 8880
     uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
@@ -2149,7 +2109,7 @@ proxies:
       headers:
         Host: vms.lifetime50.workers.dev
   - type: vless
-    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
+    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
     server: 104.21.23.72
     port: 8880
     uuid: f4e6476f-40d0-40cb-841f-cc2f6909ff20
@@ -2162,7 +2122,7 @@ proxies:
       headers:
         Host: calm-haze-d105.21-7cd.workers.dev
   - type: vless
-    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (4)
+    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
     server: 104.21.23.72
     port: 8880
     uuid: 30a88c40-581e-4952-aa4c-8af95686ede0
@@ -2174,6 +2134,53 @@ proxies:
       path: /
       headers:
         Host: rapid-lab-95ef.173-74c.workers.dev
+  - type: trojan
+    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (4)
+    server: 104.18.152.225
+    port: 443
+    password: humanity
+    udp: true
+    tls: true
+    servername: www.ignitelimit.com
+    sni: www.ignitelimit.com
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /assignment
+      headers:
+        Host: www.ignitelimit.com
+  - type: trojan
+    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+    server: 104.18.152.219
+    port: 443
+    password: humanity
+    udp: true
+    tls: true
+    servername: www.ignitelimit.com
+    sni: www.ignitelimit.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /assignment
+  - type: vless
+    name: ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
+    server: 2.27.56.216
+    port: 443
+    uuid: 5d577f62-28a8-4b7e-9441-9307b6132065
+    udp: true
+    tls: true
+    servername: sun10-67.vkuserphoto.ru
+    sni: sun10-67.vkuserphoto.ru
+    skip-cert-verify: false
+    client-fingerprint: qq
+    reality-opts:
+      public-key: 8R416wHsKA_fipQLIw2gceCaTTBJIZRMwGjNTURAx3I
+      short-id: ad55857184e91aad
+    network: xhttp
+    xhttp-opts:
+      path: /api/v1/events
+      mode: auto
   - type: vless
     name: ğŸ‡®ğŸ‡· IRä¼Šæœ—ä¸¨yoyapai.com
     server: 45.131.4.115
@@ -2260,7 +2267,7 @@ proxies:
       headers:
         Host: holy-breeze-0bac.47-dec.workers.dev
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (45)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (44)
     server: 91.206.71.8
     port: 80
     uuid: c20a0bcf-aa6f-4c35-9e62-a39b47b04e73
@@ -2361,7 +2368,7 @@ proxies:
       headers:
         Host: round-haze-8783.294.workers.dev
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (46)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (45)
     server: 108.162.198.178
     port: 80
     uuid: 47fcef29-ab4e-4aa6-932b-d95a18f28a4e
@@ -2456,7 +2463,7 @@ proxies:
       headers:
         Host: d7pu5mzr9c4b0.cloudfront.net
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (47)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (46)
     server: 199.232.78.120
     port: 443
     uuid: 8d2cbffd-43d0-458d-906b-7c54b7b51f38
@@ -2501,7 +2508,7 @@ proxies:
       public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
       short-id: 4ff31b18d1bd8227
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (48)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (47)
     server: 201.4.73.21
     port: 443
     uuid: 664f65f4-33b3-43a3-b9e5-68192d1d428e
@@ -2516,7 +2523,7 @@ proxies:
       public-key: ql7l6Vw5DFt5ZJeGE6ZxsM1kcIvZabxQVr8zkoPJoUE
       short-id: 8691df964f0bebcb
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (49)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (48)
     server: 201.4.73.21
     port: 443
     uuid: 664f65f4-33b3-43a3-b9e5-68192d1d428e
@@ -2531,7 +2538,7 @@ proxies:
       public-key: ql7l6Vw5DFt5ZJeGE6ZxsM1kcIvZabxQVr8zkoPJoUE
       short-id: 8691df964f0bebcb
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (50)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (49)
     server: 201.4.73.21
     port: 443
     uuid: 664f65f4-33b3-43a3-b9e5-68192d1d428e
@@ -2796,7 +2803,7 @@ proxies:
       headers:
         Host: notls.lukongtou.eu.org
   - type: vless
-    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (7)
+    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
     server: 91.193.58.243
     port: 80
     uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
@@ -2809,7 +2816,7 @@ proxies:
       headers:
         Host: twilight-poetry-2bfe.218-699.workers.dev
   - type: vless
-    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
+    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (7)
     server: 91.193.58.246
     port: 80
     uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
@@ -2984,7 +2991,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
   - type: vless
-    name: ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
+    name: ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com (2)
     server: 2.27.56.216
     port: 443
     uuid: 5d577f62-28a8-4b7e-9441-9307b6132065
@@ -3002,7 +3009,7 @@ proxies:
       path: /api/v1/events
       mode: auto
   - type: trojan
-    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
     server: 104.18.152.208
     port: 443
     password: humanity
@@ -3061,7 +3068,7 @@ proxies:
       public-key: TgaE-83sqLrJ6auwPP2Nq7vDO_xuFqa6uMnG4Au18jg
       short-id: "82"
   - type: trojan
-    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
+    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
     server: 104.18.152.133
     port: 443
     password: humanity
@@ -3144,7 +3151,7 @@ proxies:
       headers:
         Host: spring-sound-8d8e.36-9ff.workers.dev
   - type: vless
-    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
+    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
     server: 27.44.143.169
     port: 14343
     uuid: 1b60cff4-49ce-4bf3-9027-e4f9c47d6158
@@ -3156,7 +3163,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
   - type: vless
-    name: ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
+    name: ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
     server: 103.25.202.102
     port: 443
     uuid: a853e120-3570-462b-aec1-e8f3d4f92d24
@@ -3191,7 +3198,7 @@ proxies:
       host: b33ec4a1s226.fuhuovps.xyz
       mode: auto
   - type: vless
-    name: ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+    name: ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
     server: 104.21.28.176
     port: 443
     uuid: f5f0babe-aea2-4f07-a1fc-3c9820253f49
@@ -3222,7 +3229,7 @@ proxies:
       headers:
         Host: server15.9966338.xyz
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (51)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (50)
     server: edge-d6d4b0609348.eu-cdn391.com
     port: 443
     uuid: e75ad2eb-6c1f-45ce-8023-f5f10875df66
@@ -3261,7 +3268,7 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (52)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (51)
     server: api.ferrin.uk
     port: 443
     uuid: 7d1a74fd-8a38-4a29-863f-5da53a9e557e
@@ -3276,7 +3283,7 @@ proxies:
       path: /es
       mode: stream-one
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (53)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (52)
     server: 80.96.108.29
     port: 8443
     uuid: 11512726-b692-406f-ab49-7b28f44a8294
@@ -3353,7 +3360,7 @@ proxies:
       public-key: UTK3fM9wiII4uIcBYUYJwppN1HezxBPhxPfIxDHZqj4
       short-id: ce43937e79bc30f0
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (54)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (53)
     server: 201.58.134.155
     port: 443
     uuid: 1ab3c7c3-e1cf-4a20-bd19-ea9041e5518b
@@ -3368,7 +3375,7 @@ proxies:
       public-key: A97fxYOlZFXzk9At5tXIU9PuCdvF42o0JQdovTq0wi8
       short-id: 2958ac91fd7d96
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (55)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (54)
     server: 185.86.145.78
     port: 443
     uuid: 88e79aa6-f431-4453-8dcc-652a0c747198
@@ -3384,7 +3391,7 @@ proxies:
     network: grpc
     grpc-opts: {}
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (56)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (55)
     server: 199.232.78.120
     port: 443
     uuid: 8d2cbffd-43d0-458d-906b-7c54b7b51f38
@@ -3399,7 +3406,7 @@ proxies:
       headers:
         Host: ushetzijji.global.ssl.fastly.net.
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (57)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (56)
     server: 85.14.243.91
     port: 8443
     uuid: e75ad2eb-6c1f-45ce-8023-f5f10875df66
@@ -3431,6 +3438,21 @@ proxies:
       public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
       short-id: 8d0d0679f42ffd98
   - type: vless
+    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (8)
+    server: 104.21.70.21
+    port: 8080
+    uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+    udp: true
+    tls: false
+    servername: xstack.mahanfixe.workers.dev
+    sni: xstack.mahanfixe.workers.dev
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /xiron
+      headers:
+        Host: xstack.mahanfixe.workers.dev
+  - type: vless
     name: ğŸ‡¦ğŸ‡ªAEé˜¿è�”é…‹ä¸¨yoyapai.com
     server: ide.vipvirtualnet.eu
     port: 9990
@@ -3449,7 +3471,7 @@ proxies:
     grpc-opts:
       grpc-service-name: Aparat-stream
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (58)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (57)
     server: 185.14.29.29
     port: 443
     uuid: 6b1607f1-3a08-4681-8abd-83663a8155e7
@@ -3468,7 +3490,7 @@ proxies:
       host: static.gcore.pro
       mode: auto
   - type: vless
-    name: â�“æœªçŸ¥ä¸¨yoyapai.com (59)
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (58)
     server: 45.192.12.92
     port: 443
     uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
@@ -3496,6 +3518,20 @@ proxies:
       path: /
       headers:
         Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+  - type: vless
+    name: â�“æœªçŸ¥ä¸¨yoyapai.com (59)
+    server: 104.17.136.102
+    port: 2087
+    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+    udp: true
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: rezanoori4295.pages.dev
   - type: ss
     name: â�“æœªçŸ¥ä¸¨yoyapai.com (60)
     server: 47.254.128.109
@@ -3523,7 +3559,7 @@ proxies:
       path: /
       mode: auto
   - type: trojan
-    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (10)
+    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
     server: sclass-00.catcat321.com
     port: 20103
     password: d9064589-74af-432a-9390-5d8a9da281bf
@@ -3532,8 +3568,19 @@ proxies:
     servername: hk.catxstar.com
     sni: hk.catxstar.com
     skip-cert-verify: false
+  - type: anytls
+    name: ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (10)
+    server: 5641sdds.df6h451rh.xin
+    port: 443
+    password: 0324fbc29561
+    udp: true
+    tls: true
+    servername: images.ctfassets.net
+    sni: images.ctfassets.net
+    skip-cert-verify: false
+    client-fingerprint: chrome
   - type: vless
-    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
+    name: ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (9)
     server: 104.17.147.208
     port: 443
     uuid: 258ca28a-d982-4a40-b620-7c1c81108060
@@ -3559,6 +3606,20 @@ proxies:
     udp: true
     tls: false
     skip-cert-verify: false
+  - type: vless
+    name: ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
+    server: 196.196.148.85
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    sni: 5d0319t.nl7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
   - type: vless
     name: ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com (2)
     server: 196.196.148.90
@@ -3600,6 +3661,34 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: vless
+    name: ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+    server: 196.196.148.85
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    sni: 5d0319t.nl7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+  - type: vless
+    name: ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
+    server: 196.196.148.85
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    sni: 5d0319t.nl7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+  - type: vless
     name: â�“æœªçŸ¥ä¸¨yoyapai.com (63)
     server: saas.sin.fan
     port: 2096
@@ -3624,91 +3713,85 @@ proxy-groups:
       - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (3)
-      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (5)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (6)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (7)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (8)
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (9)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (2)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (4)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (5)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (6)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (7)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (8)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (9)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (10)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (11)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (12)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (13)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (14)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (15)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (16)
+      - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (17)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (18)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (19)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (20)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (21)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (22)
-      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (23)
-      - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (24)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
+      - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (25)
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (26)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (27)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
-      - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (16)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (17)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (28)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (19)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (29)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (30)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (31)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (32)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (33)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
+      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (22)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (34)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (35)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (36)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (23)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (24)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (35)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (25)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (37)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (26)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (36)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (37)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (27)
+      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (38)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (39)
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
-      - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (40)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (28)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (41)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (40)
       - ğŸ‡­ğŸ‡ºHUåŒˆç‰™åˆ©ä¸¨yoyapai.com
       - ğŸ‡±ğŸ‡¹LTç«‹é™¶å®›ä¸¨yoyapai.com
       - FRæ³•åœ‹ä¸¨yoyapai.com
@@ -3717,7 +3800,7 @@ proxy-groups:
       - ğŸ‡«ğŸ‡·FRæ³•å›½ä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡·FRæ³•åœ‹ä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡·FRæ³•åœ‹ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (42)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (41)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (2)
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (4)
@@ -3729,10 +3812,10 @@ proxy-groups:
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (4)
       - ğŸ‡ªğŸ‡ªEEçˆ±æ²™å°¼äºšä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (43)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (42)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (5)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (6)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (44)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (43)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (3)
       - ğŸ‡ºğŸ‡¸ USç¾�åœ‹ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸ USç¾�åœ‹ä¸¨yoyapai.com (2)
@@ -3756,9 +3839,9 @@ proxy-groups:
       - FRæ³•åœ‹ä¸¨yoyapai.com (6)
       - FRæ³•åœ‹ä¸¨yoyapai.com (7)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (11)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (4)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (5)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ç¯€é»�ä¸¨yoyapai.com
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ç¯€é»�ä¸¨yoyapai.com (2)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ç¯€é»�ä¸¨yoyapai.com
@@ -3788,43 +3871,49 @@ proxy-groups:
       - ğŸ‡¨ğŸ‡¦åŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦åŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
       - ğŸ‡ºğŸ‡¸ ç¾�åœ‹ä¸¨yoyapai.com
-      - ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
+      - ğŸ‡ºğŸ‡¸ç¾�åœ‹ä¸¨yoyapai.com
       - ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com
+      - ğŸ‡¸ğŸ‡ªç‘�å…¸ä¸¨yoyapai.com
+      - ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
+      - ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com (2)
       - ğŸ‡¦ğŸ‡²äº�ç¾�å°¼äº�ä¸¨yoyapai.com
       - FRæ³•å›½ä¸¨yoyapai.com
       - ğŸ‡·ğŸ‡º RUä¿„ç½—æ–¯ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªå¾·å›½ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­æ³°å›½ä¸¨yoyapai.com
       - " ğŸ‡ªğŸ‡¸ ESè¥¿ç�­ç‰™ä¸¨yoyapai.com"
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (4)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡· IRä¼Šæœ—ä¸¨yoyapai.com
       - ğŸ‡ªğŸ‡ª EEä¸¨yoyapai.comçˆ±æ²™å°¼äºšä¸¨yoyapai.com
       - ğŸ‡¨ğŸ‡¿ æ�·å…‹ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­THæ³°åœ‹ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­ Thailandæ³°å›½ä¸¨yoyapai.com
       - â�“å…�è²»ç¯€é»�ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (45)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (44)
       - ğŸ—½ğŸ‡ºğŸ‡¸ç¾�åœ‹CloudFlareèŠ‚ç‚¹ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡·IRä¼Šæœ—ä¸¨yoyapai.com
       - ğŸ‡·ğŸ‡ºRUä¿„ç½—æ–¯ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com (2)
       - ğŸ‡¹ğŸ‡­THæ³°å›½ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªDEå¾·åœ‹ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (46)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (45)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (13)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (14)
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com (2)
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com (3)
       - ğŸ‡±ğŸ‡°LKæ–¯é‡Œå…°å�¡ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­THæ³°å›½
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (47)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (46)
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (47)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (48)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (49)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (50)
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com (3)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (8)
       - ğŸ‡ªğŸ‡ªEEçˆ±æ²™å°¼äºšä¸¨yoyapai.com (2)
@@ -3842,8 +3931,8 @@ proxy-groups:
       - ğŸ‡¸ğŸ‡¬ SGæ–°åŠ å�¡
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (2)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (3)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (7)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
       - ç¾�åœ‹ä¸¨yoyapai.com (2)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ç¯€é»�ä¸¨yoyapai.com (6)
       - ğŸ‡ºğŸ‡¦çƒ�å…‹è˜­ä¸¨yoyapai.com
@@ -3856,48 +3945,54 @@ proxy-groups:
       - ğŸ‡¹ğŸ‡­THæ³°åœ‹ä¸¨yoyapai.com (2)
       - JPæ—¥æœ¬ä¸¨yoyapai.com
       - ğŸ‡¦ğŸ‡ª_é˜¿æ‹‰ä¼¯è�”å�ˆé…‹é•¿å›½ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com (2)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
       - ğŸ‡¹ğŸ‡­THæ³°å›½ä¸¨yoyapai.com (2)
       - ğŸ‡°ğŸ‡·KRéŸ©å›½ä¸¨yoyapai.com
       - ğŸ‡±ğŸ‡»LVæ‹‰è„±ç»´äºšä¸¨yoyapai.com
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
       - ğŸ‡¹ğŸ‡·TRåœŸè€³å…¶ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡³INå�°åº¦ä¸¨yoyapai.com
       - ğŸ‡³ğŸ‡´NOæŒªå¨�ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡¼TWè‡ºç�£ä¸¨yoyapai.com
       - ğŸ‡°ğŸ‡·KRéŸ©åœ‹ä¸¨yoyapai.com
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
       - ğŸ‡»ğŸ‡³VNè¶Šå�—ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (51)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (50)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (51)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (52)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (53)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (7)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (10)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (11)
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (53)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (54)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (55)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (56)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (57)
       - ğŸ‡®ğŸ‡±ILä»¥è‰²åˆ—ä¸¨yoyapai.com
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (8)
       - ğŸ‡¦ğŸ‡ªAEé˜¿è�”é…‹ä¸¨yoyapai.com
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (57)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (58)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (59)
       - ğŸ‡°ğŸ‡·KRéŸ©å›½
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (59)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (60)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (61)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (10)
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (9)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (12)
+      - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
       - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (62)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (4)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+      - ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (63)
   - name: â™»ï¸� è‡ªåŠ¨é€‰æ‹©
     type: url-test
@@ -3905,91 +4000,85 @@ proxy-groups:
       - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (3)
-      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (5)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (6)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (7)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (8)
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (9)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (2)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (4)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (5)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (6)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (7)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (8)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (9)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (10)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (11)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (12)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (13)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (14)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (15)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (16)
+      - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (17)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (18)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (19)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (20)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (21)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (22)
-      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (23)
-      - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (24)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
+      - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (25)
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (26)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (27)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
-      - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (16)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (17)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (28)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (19)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (29)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (30)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (31)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (32)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (33)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
+      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (22)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (34)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (35)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (36)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (23)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (24)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (35)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (25)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (37)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (26)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (36)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (37)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (27)
+      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (38)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (39)
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
-      - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (40)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (28)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (41)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (40)
       - ğŸ‡­ğŸ‡ºHUåŒˆç‰™åˆ©ä¸¨yoyapai.com
       - ğŸ‡±ğŸ‡¹LTç«‹é™¶å®›ä¸¨yoyapai.com
       - FRæ³•åœ‹ä¸¨yoyapai.com
@@ -3998,7 +4087,7 @@ proxy-groups:
       - ğŸ‡«ğŸ‡·FRæ³•å›½ä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡·FRæ³•åœ‹ä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡·FRæ³•åœ‹ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (42)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (41)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (2)
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (4)
@@ -4010,10 +4099,10 @@ proxy-groups:
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (4)
       - ğŸ‡ªğŸ‡ªEEçˆ±æ²™å°¼äºšä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (43)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (42)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (5)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (6)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (44)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (43)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (3)
       - ğŸ‡ºğŸ‡¸ USç¾�åœ‹ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸ USç¾�åœ‹ä¸¨yoyapai.com (2)
@@ -4037,9 +4126,9 @@ proxy-groups:
       - FRæ³•åœ‹ä¸¨yoyapai.com (6)
       - FRæ³•åœ‹ä¸¨yoyapai.com (7)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (11)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (4)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (5)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ç¯€é»�ä¸¨yoyapai.com
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ç¯€é»�ä¸¨yoyapai.com (2)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ç¯€é»�ä¸¨yoyapai.com
@@ -4069,43 +4158,49 @@ proxy-groups:
       - ğŸ‡¨ğŸ‡¦åŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦åŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
       - ğŸ‡ºğŸ‡¸ ç¾�åœ‹ä¸¨yoyapai.com
-      - ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
+      - ğŸ‡ºğŸ‡¸ç¾�åœ‹ä¸¨yoyapai.com
       - ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com
+      - ğŸ‡¸ğŸ‡ªç‘�å…¸ä¸¨yoyapai.com
+      - ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
+      - ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com (2)
       - ğŸ‡¦ğŸ‡²äº�ç¾�å°¼äº�ä¸¨yoyapai.com
       - FRæ³•å›½ä¸¨yoyapai.com
       - ğŸ‡·ğŸ‡º RUä¿„ç½—æ–¯ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªå¾·å›½ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­æ³°å›½ä¸¨yoyapai.com
       - " ğŸ‡ªğŸ‡¸ ESè¥¿ç�­ç‰™ä¸¨yoyapai.com"
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (4)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡· IRä¼Šæœ—ä¸¨yoyapai.com
       - ğŸ‡ªğŸ‡ª EEä¸¨yoyapai.comçˆ±æ²™å°¼äºšä¸¨yoyapai.com
       - ğŸ‡¨ğŸ‡¿ æ�·å…‹ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­THæ³°åœ‹ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­ Thailandæ³°å›½ä¸¨yoyapai.com
       - â�“å…�è²»ç¯€é»�ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (45)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (44)
       - ğŸ—½ğŸ‡ºğŸ‡¸ç¾�åœ‹CloudFlareèŠ‚ç‚¹ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡·IRä¼Šæœ—ä¸¨yoyapai.com
       - ğŸ‡·ğŸ‡ºRUä¿„ç½—æ–¯ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com (2)
       - ğŸ‡¹ğŸ‡­THæ³°å›½ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªDEå¾·åœ‹ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (46)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (45)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (13)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (14)
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com (2)
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com (3)
       - ğŸ‡±ğŸ‡°LKæ–¯é‡Œå…°å�¡ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­THæ³°å›½
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (47)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (46)
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (47)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (48)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (49)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (50)
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com (3)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (8)
       - ğŸ‡ªğŸ‡ªEEçˆ±æ²™å°¼äºšä¸¨yoyapai.com (2)
@@ -4123,8 +4218,8 @@ proxy-groups:
       - ğŸ‡¸ğŸ‡¬ SGæ–°åŠ å�¡
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (2)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (3)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (7)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
       - ç¾�åœ‹ä¸¨yoyapai.com (2)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ç¯€é»�ä¸¨yoyapai.com (6)
       - ğŸ‡ºğŸ‡¦çƒ�å…‹è˜­ä¸¨yoyapai.com
@@ -4137,48 +4232,54 @@ proxy-groups:
       - ğŸ‡¹ğŸ‡­THæ³°åœ‹ä¸¨yoyapai.com (2)
       - JPæ—¥æœ¬ä¸¨yoyapai.com
       - ğŸ‡¦ğŸ‡ª_é˜¿æ‹‰ä¼¯è�”å�ˆé…‹é•¿å›½ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com (2)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
       - ğŸ‡¹ğŸ‡­THæ³°å›½ä¸¨yoyapai.com (2)
       - ğŸ‡°ğŸ‡·KRéŸ©å›½ä¸¨yoyapai.com
       - ğŸ‡±ğŸ‡»LVæ‹‰è„±ç»´äºšä¸¨yoyapai.com
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
       - ğŸ‡¹ğŸ‡·TRåœŸè€³å…¶ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡³INå�°åº¦ä¸¨yoyapai.com
       - ğŸ‡³ğŸ‡´NOæŒªå¨�ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡¼TWè‡ºç�£ä¸¨yoyapai.com
       - ğŸ‡°ğŸ‡·KRéŸ©åœ‹ä¸¨yoyapai.com
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
       - ğŸ‡»ğŸ‡³VNè¶Šå�—ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (51)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (50)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (51)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (52)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (53)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (7)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (10)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (11)
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (53)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (54)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (55)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (56)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (57)
       - ğŸ‡®ğŸ‡±ILä»¥è‰²åˆ—ä¸¨yoyapai.com
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (8)
       - ğŸ‡¦ğŸ‡ªAEé˜¿è�”é…‹ä¸¨yoyapai.com
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (57)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (58)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (59)
       - ğŸ‡°ğŸ‡·KRéŸ©å›½
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (59)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (60)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (61)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (10)
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (9)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (12)
+      - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
       - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (62)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (4)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+      - ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (63)
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -4192,91 +4293,85 @@ proxy-groups:
       - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (3)
-      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (5)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (6)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (7)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (8)
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (9)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (2)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (4)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (5)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (6)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (7)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (8)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (9)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (10)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (11)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (12)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (13)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (14)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (15)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (16)
+      - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (17)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (18)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (19)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (20)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (21)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (22)
-      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (23)
-      - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (24)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
+      - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (25)
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (26)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (27)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
-      - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (16)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (17)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (28)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (19)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (29)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (30)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (31)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (32)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (33)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
+      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (22)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (34)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (35)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (36)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (23)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (24)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (35)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (25)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (37)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (26)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (36)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (37)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (27)
+      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (38)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (39)
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
-      - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (40)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (28)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (41)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (40)
       - ğŸ‡­ğŸ‡ºHUåŒˆç‰™åˆ©ä¸¨yoyapai.com
       - ğŸ‡±ğŸ‡¹LTç«‹é™¶å®›ä¸¨yoyapai.com
       - FRæ³•åœ‹ä¸¨yoyapai.com
@@ -4285,7 +4380,7 @@ proxy-groups:
       - ğŸ‡«ğŸ‡·FRæ³•å›½ä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡·FRæ³•åœ‹ä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡·FRæ³•åœ‹ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (42)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (41)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (2)
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (4)
@@ -4297,10 +4392,10 @@ proxy-groups:
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (4)
       - ğŸ‡ªğŸ‡ªEEçˆ±æ²™å°¼äºšä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (43)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (42)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (5)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (6)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (44)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (43)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (3)
       - ğŸ‡ºğŸ‡¸ USç¾�åœ‹ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸ USç¾�åœ‹ä¸¨yoyapai.com (2)
@@ -4324,9 +4419,9 @@ proxy-groups:
       - FRæ³•åœ‹ä¸¨yoyapai.com (6)
       - FRæ³•åœ‹ä¸¨yoyapai.com (7)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (11)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (4)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (5)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ç¯€é»�ä¸¨yoyapai.com
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ç¯€é»�ä¸¨yoyapai.com (2)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ç¯€é»�ä¸¨yoyapai.com
@@ -4356,43 +4451,49 @@ proxy-groups:
       - ğŸ‡¨ğŸ‡¦åŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦åŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
       - ğŸ‡ºğŸ‡¸ ç¾�åœ‹ä¸¨yoyapai.com
-      - ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
+      - ğŸ‡ºğŸ‡¸ç¾�åœ‹ä¸¨yoyapai.com
       - ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com
+      - ğŸ‡¸ğŸ‡ªç‘�å…¸ä¸¨yoyapai.com
+      - ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
+      - ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com (2)
       - ğŸ‡¦ğŸ‡²äº�ç¾�å°¼äº�ä¸¨yoyapai.com
       - FRæ³•å›½ä¸¨yoyapai.com
       - ğŸ‡·ğŸ‡º RUä¿„ç½—æ–¯ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªå¾·å›½ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­æ³°å›½ä¸¨yoyapai.com
       - " ğŸ‡ªğŸ‡¸ ESè¥¿ç�­ç‰™ä¸¨yoyapai.com"
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (4)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡· IRä¼Šæœ—ä¸¨yoyapai.com
       - ğŸ‡ªğŸ‡ª EEä¸¨yoyapai.comçˆ±æ²™å°¼äºšä¸¨yoyapai.com
       - ğŸ‡¨ğŸ‡¿ æ�·å…‹ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­THæ³°åœ‹ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­ Thailandæ³°å›½ä¸¨yoyapai.com
       - â�“å…�è²»ç¯€é»�ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (45)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (44)
       - ğŸ—½ğŸ‡ºğŸ‡¸ç¾�åœ‹CloudFlareèŠ‚ç‚¹ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡·IRä¼Šæœ—ä¸¨yoyapai.com
       - ğŸ‡·ğŸ‡ºRUä¿„ç½—æ–¯ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com (2)
       - ğŸ‡¹ğŸ‡­THæ³°å›½ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªDEå¾·åœ‹ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (46)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (45)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (13)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (14)
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com (2)
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com (3)
       - ğŸ‡±ğŸ‡°LKæ–¯é‡Œå…°å�¡ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­THæ³°å›½
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (47)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (46)
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (47)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (48)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (49)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (50)
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com (3)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (8)
       - ğŸ‡ªğŸ‡ªEEçˆ±æ²™å°¼äºšä¸¨yoyapai.com (2)
@@ -4410,8 +4511,8 @@ proxy-groups:
       - ğŸ‡¸ğŸ‡¬ SGæ–°åŠ å�¡
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (2)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (3)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (7)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
       - ç¾�åœ‹ä¸¨yoyapai.com (2)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ç¯€é»�ä¸¨yoyapai.com (6)
       - ğŸ‡ºğŸ‡¦çƒ�å…‹è˜­ä¸¨yoyapai.com
@@ -4424,48 +4525,54 @@ proxy-groups:
       - ğŸ‡¹ğŸ‡­THæ³°åœ‹ä¸¨yoyapai.com (2)
       - JPæ—¥æœ¬ä¸¨yoyapai.com
       - ğŸ‡¦ğŸ‡ª_é˜¿æ‹‰ä¼¯è�”å�ˆé…‹é•¿å›½ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com (2)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
       - ğŸ‡¹ğŸ‡­THæ³°å›½ä¸¨yoyapai.com (2)
       - ğŸ‡°ğŸ‡·KRéŸ©å›½ä¸¨yoyapai.com
       - ğŸ‡±ğŸ‡»LVæ‹‰è„±ç»´äºšä¸¨yoyapai.com
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
       - ğŸ‡¹ğŸ‡·TRåœŸè€³å…¶ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡³INå�°åº¦ä¸¨yoyapai.com
       - ğŸ‡³ğŸ‡´NOæŒªå¨�ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡¼TWè‡ºç�£ä¸¨yoyapai.com
       - ğŸ‡°ğŸ‡·KRéŸ©åœ‹ä¸¨yoyapai.com
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
       - ğŸ‡»ğŸ‡³VNè¶Šå�—ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (51)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (50)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (51)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (52)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (53)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (7)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (10)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (11)
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (53)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (54)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (55)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (56)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (57)
       - ğŸ‡®ğŸ‡±ILä»¥è‰²åˆ—ä¸¨yoyapai.com
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (8)
       - ğŸ‡¦ğŸ‡ªAEé˜¿è�”é…‹ä¸¨yoyapai.com
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (57)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (58)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (59)
       - ğŸ‡°ğŸ‡·KRéŸ©å›½
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (59)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (60)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (61)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (10)
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (9)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (12)
+      - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
       - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (62)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (4)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+      - ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (63)
   - name: ğŸ“² ç”µæŠ¥ä¿¡æ�¯
     type: select
@@ -4475,91 +4582,85 @@ proxy-groups:
       - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (3)
-      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (5)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (6)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (7)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (8)
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (9)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (2)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (4)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (5)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (6)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (7)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (8)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (9)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (10)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (11)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (12)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (13)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (14)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (15)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (16)
+      - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (17)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (18)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (19)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (20)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (21)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (22)
-      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (23)
-      - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (24)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
+      - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (25)
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (26)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (27)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
-      - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (16)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (17)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (28)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (19)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (29)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (30)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (31)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (32)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (33)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
+      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (22)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (34)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (35)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (36)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (23)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (24)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (35)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (25)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (37)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (26)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (36)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (37)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (27)
+      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (38)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (39)
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
-      - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (40)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (28)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (41)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (40)
       - ğŸ‡­ğŸ‡ºHUåŒˆç‰™åˆ©ä¸¨yoyapai.com
       - ğŸ‡±ğŸ‡¹LTç«‹é™¶å®›ä¸¨yoyapai.com
       - FRæ³•åœ‹ä¸¨yoyapai.com
@@ -4568,7 +4669,7 @@ proxy-groups:
       - ğŸ‡«ğŸ‡·FRæ³•å›½ä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡·FRæ³•åœ‹ä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡·FRæ³•åœ‹ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (42)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (41)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (2)
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (4)
@@ -4580,10 +4681,10 @@ proxy-groups:
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (4)
       - ğŸ‡ªğŸ‡ªEEçˆ±æ²™å°¼äºšä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (43)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (42)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (5)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (6)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (44)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (43)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (3)
       - ğŸ‡ºğŸ‡¸ USç¾�åœ‹ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸ USç¾�åœ‹ä¸¨yoyapai.com (2)
@@ -4607,9 +4708,9 @@ proxy-groups:
       - FRæ³•åœ‹ä¸¨yoyapai.com (6)
       - FRæ³•åœ‹ä¸¨yoyapai.com (7)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (11)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (4)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (5)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ç¯€é»�ä¸¨yoyapai.com
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ç¯€é»�ä¸¨yoyapai.com (2)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ç¯€é»�ä¸¨yoyapai.com
@@ -4639,43 +4740,49 @@ proxy-groups:
       - ğŸ‡¨ğŸ‡¦åŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦åŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
       - ğŸ‡ºğŸ‡¸ ç¾�åœ‹ä¸¨yoyapai.com
-      - ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
+      - ğŸ‡ºğŸ‡¸ç¾�åœ‹ä¸¨yoyapai.com
       - ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com
+      - ğŸ‡¸ğŸ‡ªç‘�å…¸ä¸¨yoyapai.com
+      - ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
+      - ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com (2)
       - ğŸ‡¦ğŸ‡²äº�ç¾�å°¼äº�ä¸¨yoyapai.com
       - FRæ³•å›½ä¸¨yoyapai.com
       - ğŸ‡·ğŸ‡º RUä¿„ç½—æ–¯ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªå¾·å›½ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­æ³°å›½ä¸¨yoyapai.com
       - " ğŸ‡ªğŸ‡¸ ESè¥¿ç�­ç‰™ä¸¨yoyapai.com"
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (4)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡· IRä¼Šæœ—ä¸¨yoyapai.com
       - ğŸ‡ªğŸ‡ª EEä¸¨yoyapai.comçˆ±æ²™å°¼äºšä¸¨yoyapai.com
       - ğŸ‡¨ğŸ‡¿ æ�·å…‹ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­THæ³°åœ‹ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­ Thailandæ³°å›½ä¸¨yoyapai.com
       - â�“å…�è²»ç¯€é»�ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (45)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (44)
       - ğŸ—½ğŸ‡ºğŸ‡¸ç¾�åœ‹CloudFlareèŠ‚ç‚¹ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡·IRä¼Šæœ—ä¸¨yoyapai.com
       - ğŸ‡·ğŸ‡ºRUä¿„ç½—æ–¯ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com (2)
       - ğŸ‡¹ğŸ‡­THæ³°å›½ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªDEå¾·åœ‹ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (46)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (45)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (13)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (14)
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com (2)
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com (3)
       - ğŸ‡±ğŸ‡°LKæ–¯é‡Œå…°å�¡ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­THæ³°å›½
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (47)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (46)
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (47)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (48)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (49)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (50)
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com (3)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (8)
       - ğŸ‡ªğŸ‡ªEEçˆ±æ²™å°¼äºšä¸¨yoyapai.com (2)
@@ -4693,8 +4800,8 @@ proxy-groups:
       - ğŸ‡¸ğŸ‡¬ SGæ–°åŠ å�¡
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (2)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (3)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (7)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
       - ç¾�åœ‹ä¸¨yoyapai.com (2)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ç¯€é»�ä¸¨yoyapai.com (6)
       - ğŸ‡ºğŸ‡¦çƒ�å…‹è˜­ä¸¨yoyapai.com
@@ -4707,48 +4814,54 @@ proxy-groups:
       - ğŸ‡¹ğŸ‡­THæ³°åœ‹ä¸¨yoyapai.com (2)
       - JPæ—¥æœ¬ä¸¨yoyapai.com
       - ğŸ‡¦ğŸ‡ª_é˜¿æ‹‰ä¼¯è�”å�ˆé…‹é•¿å›½ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com (2)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
       - ğŸ‡¹ğŸ‡­THæ³°å›½ä¸¨yoyapai.com (2)
       - ğŸ‡°ğŸ‡·KRéŸ©å›½ä¸¨yoyapai.com
       - ğŸ‡±ğŸ‡»LVæ‹‰è„±ç»´äºšä¸¨yoyapai.com
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
       - ğŸ‡¹ğŸ‡·TRåœŸè€³å…¶ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡³INå�°åº¦ä¸¨yoyapai.com
       - ğŸ‡³ğŸ‡´NOæŒªå¨�ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡¼TWè‡ºç�£ä¸¨yoyapai.com
       - ğŸ‡°ğŸ‡·KRéŸ©åœ‹ä¸¨yoyapai.com
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
       - ğŸ‡»ğŸ‡³VNè¶Šå�—ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (51)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (50)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (51)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (52)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (53)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (7)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (10)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (11)
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (53)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (54)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (55)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (56)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (57)
       - ğŸ‡®ğŸ‡±ILä»¥è‰²åˆ—ä¸¨yoyapai.com
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (8)
       - ğŸ‡¦ğŸ‡ªAEé˜¿è�”é…‹ä¸¨yoyapai.com
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (57)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (58)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (59)
       - ğŸ‡°ğŸ‡·KRéŸ©å›½
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (59)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (60)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (61)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (10)
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (9)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (12)
+      - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
       - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (62)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (4)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+      - ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (63)
   - name: â“‚ï¸� å¾®è½¯æœ�åŠ¡
     type: select
@@ -4758,91 +4871,85 @@ proxy-groups:
       - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (3)
-      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (5)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (6)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (7)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (8)
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (9)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (2)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (4)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (5)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (6)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (7)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (8)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (9)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (10)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (11)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (12)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (13)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (14)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (15)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (16)
+      - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (17)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (18)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (19)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (20)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (21)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (22)
-      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (23)
-      - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (24)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
+      - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (25)
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (26)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (27)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
-      - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (16)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (17)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (28)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (19)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (29)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (30)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (31)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (32)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (33)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
+      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (22)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (34)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (35)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (36)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (23)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (24)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (35)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (25)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (37)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (26)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (36)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (37)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (27)
+      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (38)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (39)
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
-      - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (40)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (28)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (41)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (40)
       - ğŸ‡­ğŸ‡ºHUåŒˆç‰™åˆ©ä¸¨yoyapai.com
       - ğŸ‡±ğŸ‡¹LTç«‹é™¶å®›ä¸¨yoyapai.com
       - FRæ³•åœ‹ä¸¨yoyapai.com
@@ -4851,7 +4958,7 @@ proxy-groups:
       - ğŸ‡«ğŸ‡·FRæ³•å›½ä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡·FRæ³•åœ‹ä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡·FRæ³•åœ‹ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (42)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (41)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (2)
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (4)
@@ -4863,10 +4970,10 @@ proxy-groups:
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (4)
       - ğŸ‡ªğŸ‡ªEEçˆ±æ²™å°¼äºšä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (43)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (42)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (5)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (6)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (44)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (43)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (3)
       - ğŸ‡ºğŸ‡¸ USç¾�åœ‹ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸ USç¾�åœ‹ä¸¨yoyapai.com (2)
@@ -4890,9 +4997,9 @@ proxy-groups:
       - FRæ³•åœ‹ä¸¨yoyapai.com (6)
       - FRæ³•åœ‹ä¸¨yoyapai.com (7)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (11)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (4)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (5)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ç¯€é»�ä¸¨yoyapai.com
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ç¯€é»�ä¸¨yoyapai.com (2)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ç¯€é»�ä¸¨yoyapai.com
@@ -4922,43 +5029,49 @@ proxy-groups:
       - ğŸ‡¨ğŸ‡¦åŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦åŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
       - ğŸ‡ºğŸ‡¸ ç¾�åœ‹ä¸¨yoyapai.com
-      - ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
+      - ğŸ‡ºğŸ‡¸ç¾�åœ‹ä¸¨yoyapai.com
       - ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com
+      - ğŸ‡¸ğŸ‡ªç‘�å…¸ä¸¨yoyapai.com
+      - ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
+      - ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com (2)
       - ğŸ‡¦ğŸ‡²äº�ç¾�å°¼äº�ä¸¨yoyapai.com
       - FRæ³•å›½ä¸¨yoyapai.com
       - ğŸ‡·ğŸ‡º RUä¿„ç½—æ–¯ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªå¾·å›½ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­æ³°å›½ä¸¨yoyapai.com
       - " ğŸ‡ªğŸ‡¸ ESè¥¿ç�­ç‰™ä¸¨yoyapai.com"
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (4)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡· IRä¼Šæœ—ä¸¨yoyapai.com
       - ğŸ‡ªğŸ‡ª EEä¸¨yoyapai.comçˆ±æ²™å°¼äºšä¸¨yoyapai.com
       - ğŸ‡¨ğŸ‡¿ æ�·å…‹ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­THæ³°åœ‹ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­ Thailandæ³°å›½ä¸¨yoyapai.com
       - â�“å…�è²»ç¯€é»�ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (45)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (44)
       - ğŸ—½ğŸ‡ºğŸ‡¸ç¾�åœ‹CloudFlareèŠ‚ç‚¹ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡·IRä¼Šæœ—ä¸¨yoyapai.com
       - ğŸ‡·ğŸ‡ºRUä¿„ç½—æ–¯ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com (2)
       - ğŸ‡¹ğŸ‡­THæ³°å›½ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªDEå¾·åœ‹ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (46)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (45)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (13)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (14)
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com (2)
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com (3)
       - ğŸ‡±ğŸ‡°LKæ–¯é‡Œå…°å�¡ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­THæ³°å›½
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (47)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (46)
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (47)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (48)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (49)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (50)
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com (3)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (8)
       - ğŸ‡ªğŸ‡ªEEçˆ±æ²™å°¼äºšä¸¨yoyapai.com (2)
@@ -4976,8 +5089,8 @@ proxy-groups:
       - ğŸ‡¸ğŸ‡¬ SGæ–°åŠ å�¡
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (2)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (3)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (7)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
       - ç¾�åœ‹ä¸¨yoyapai.com (2)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ç¯€é»�ä¸¨yoyapai.com (6)
       - ğŸ‡ºğŸ‡¦çƒ�å…‹è˜­ä¸¨yoyapai.com
@@ -4990,48 +5103,54 @@ proxy-groups:
       - ğŸ‡¹ğŸ‡­THæ³°åœ‹ä¸¨yoyapai.com (2)
       - JPæ—¥æœ¬ä¸¨yoyapai.com
       - ğŸ‡¦ğŸ‡ª_é˜¿æ‹‰ä¼¯è�”å�ˆé…‹é•¿å›½ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com (2)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
       - ğŸ‡¹ğŸ‡­THæ³°å›½ä¸¨yoyapai.com (2)
       - ğŸ‡°ğŸ‡·KRéŸ©å›½ä¸¨yoyapai.com
       - ğŸ‡±ğŸ‡»LVæ‹‰è„±ç»´äºšä¸¨yoyapai.com
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
       - ğŸ‡¹ğŸ‡·TRåœŸè€³å…¶ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡³INå�°åº¦ä¸¨yoyapai.com
       - ğŸ‡³ğŸ‡´NOæŒªå¨�ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡¼TWè‡ºç�£ä¸¨yoyapai.com
       - ğŸ‡°ğŸ‡·KRéŸ©åœ‹ä¸¨yoyapai.com
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
       - ğŸ‡»ğŸ‡³VNè¶Šå�—ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (51)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (50)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (51)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (52)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (53)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (7)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (10)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (11)
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (53)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (54)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (55)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (56)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (57)
       - ğŸ‡®ğŸ‡±ILä»¥è‰²åˆ—ä¸¨yoyapai.com
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (8)
       - ğŸ‡¦ğŸ‡ªAEé˜¿è�”é…‹ä¸¨yoyapai.com
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (57)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (58)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (59)
       - ğŸ‡°ğŸ‡·KRéŸ©å›½
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (59)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (60)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (61)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (10)
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (9)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (12)
+      - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
       - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (62)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (4)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+      - ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (63)
   - name: ğŸ�� è‹¹æ�œæœ�åŠ¡
     type: select
@@ -5041,91 +5160,85 @@ proxy-groups:
       - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (3)
-      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (5)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (6)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (7)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (8)
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (9)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (2)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (4)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (5)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (6)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (7)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (8)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (9)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (10)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (11)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (12)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (13)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (14)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (15)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (16)
+      - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (17)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (18)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (19)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (20)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (21)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (22)
-      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (23)
-      - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (24)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
+      - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (25)
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (26)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (27)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
-      - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (16)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (17)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (28)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (19)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (29)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (30)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (31)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (32)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (33)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
+      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (22)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (34)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (35)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (36)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (23)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (24)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (35)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (25)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (37)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (26)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (36)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (37)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (27)
+      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (38)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (39)
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
-      - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (40)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (28)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (41)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (40)
       - ğŸ‡­ğŸ‡ºHUåŒˆç‰™åˆ©ä¸¨yoyapai.com
       - ğŸ‡±ğŸ‡¹LTç«‹é™¶å®›ä¸¨yoyapai.com
       - FRæ³•åœ‹ä¸¨yoyapai.com
@@ -5134,7 +5247,7 @@ proxy-groups:
       - ğŸ‡«ğŸ‡·FRæ³•å›½ä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡·FRæ³•åœ‹ä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡·FRæ³•åœ‹ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (42)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (41)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (2)
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (4)
@@ -5146,10 +5259,10 @@ proxy-groups:
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (4)
       - ğŸ‡ªğŸ‡ªEEçˆ±æ²™å°¼äºšä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (43)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (42)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (5)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (6)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (44)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (43)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (3)
       - ğŸ‡ºğŸ‡¸ USç¾�åœ‹ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸ USç¾�åœ‹ä¸¨yoyapai.com (2)
@@ -5173,9 +5286,9 @@ proxy-groups:
       - FRæ³•åœ‹ä¸¨yoyapai.com (6)
       - FRæ³•åœ‹ä¸¨yoyapai.com (7)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (11)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (4)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (5)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ç¯€é»�ä¸¨yoyapai.com
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ç¯€é»�ä¸¨yoyapai.com (2)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ç¯€é»�ä¸¨yoyapai.com
@@ -5205,43 +5318,49 @@ proxy-groups:
       - ğŸ‡¨ğŸ‡¦åŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦åŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
       - ğŸ‡ºğŸ‡¸ ç¾�åœ‹ä¸¨yoyapai.com
-      - ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
+      - ğŸ‡ºğŸ‡¸ç¾�åœ‹ä¸¨yoyapai.com
       - ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com
+      - ğŸ‡¸ğŸ‡ªç‘�å…¸ä¸¨yoyapai.com
+      - ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
+      - ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com (2)
       - ğŸ‡¦ğŸ‡²äº�ç¾�å°¼äº�ä¸¨yoyapai.com
       - FRæ³•å›½ä¸¨yoyapai.com
       - ğŸ‡·ğŸ‡º RUä¿„ç½—æ–¯ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªå¾·å›½ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­æ³°å›½ä¸¨yoyapai.com
       - " ğŸ‡ªğŸ‡¸ ESè¥¿ç�­ç‰™ä¸¨yoyapai.com"
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (4)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡· IRä¼Šæœ—ä¸¨yoyapai.com
       - ğŸ‡ªğŸ‡ª EEä¸¨yoyapai.comçˆ±æ²™å°¼äºšä¸¨yoyapai.com
       - ğŸ‡¨ğŸ‡¿ æ�·å…‹ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­THæ³°åœ‹ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­ Thailandæ³°å›½ä¸¨yoyapai.com
       - â�“å…�è²»ç¯€é»�ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (45)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (44)
       - ğŸ—½ğŸ‡ºğŸ‡¸ç¾�åœ‹CloudFlareèŠ‚ç‚¹ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡·IRä¼Šæœ—ä¸¨yoyapai.com
       - ğŸ‡·ğŸ‡ºRUä¿„ç½—æ–¯ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com (2)
       - ğŸ‡¹ğŸ‡­THæ³°å›½ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªDEå¾·åœ‹ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (46)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (45)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (13)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (14)
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com (2)
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com (3)
       - ğŸ‡±ğŸ‡°LKæ–¯é‡Œå…°å�¡ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­THæ³°å›½
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (47)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (46)
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (47)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (48)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (49)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (50)
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com (3)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (8)
       - ğŸ‡ªğŸ‡ªEEçˆ±æ²™å°¼äºšä¸¨yoyapai.com (2)
@@ -5259,8 +5378,8 @@ proxy-groups:
       - ğŸ‡¸ğŸ‡¬ SGæ–°åŠ å�¡
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (2)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (3)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (7)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
       - ç¾�åœ‹ä¸¨yoyapai.com (2)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ç¯€é»�ä¸¨yoyapai.com (6)
       - ğŸ‡ºğŸ‡¦çƒ�å…‹è˜­ä¸¨yoyapai.com
@@ -5273,48 +5392,54 @@ proxy-groups:
       - ğŸ‡¹ğŸ‡­THæ³°åœ‹ä¸¨yoyapai.com (2)
       - JPæ—¥æœ¬ä¸¨yoyapai.com
       - ğŸ‡¦ğŸ‡ª_é˜¿æ‹‰ä¼¯è�”å�ˆé…‹é•¿å›½ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com (2)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
       - ğŸ‡¹ğŸ‡­THæ³°å›½ä¸¨yoyapai.com (2)
       - ğŸ‡°ğŸ‡·KRéŸ©å›½ä¸¨yoyapai.com
       - ğŸ‡±ğŸ‡»LVæ‹‰è„±ç»´äºšä¸¨yoyapai.com
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
       - ğŸ‡¹ğŸ‡·TRåœŸè€³å…¶ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡³INå�°åº¦ä¸¨yoyapai.com
       - ğŸ‡³ğŸ‡´NOæŒªå¨�ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡¼TWè‡ºç�£ä¸¨yoyapai.com
       - ğŸ‡°ğŸ‡·KRéŸ©åœ‹ä¸¨yoyapai.com
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
       - ğŸ‡»ğŸ‡³VNè¶Šå�—ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (51)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (50)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (51)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (52)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (53)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (7)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (10)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (11)
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (53)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (54)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (55)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (56)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (57)
       - ğŸ‡®ğŸ‡±ILä»¥è‰²åˆ—ä¸¨yoyapai.com
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (8)
       - ğŸ‡¦ğŸ‡ªAEé˜¿è�”é…‹ä¸¨yoyapai.com
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (57)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (58)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (59)
       - ğŸ‡°ğŸ‡·KRéŸ©å›½
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (59)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (60)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (61)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (10)
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (9)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (12)
+      - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
       - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (62)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (4)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+      - ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (63)
   - name: ğŸ�¯ å…¨ç�ƒç›´è¿�
     type: select
@@ -5341,91 +5466,85 @@ proxy-groups:
       - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (3)
-      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (5)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (6)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (7)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (8)
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (9)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (2)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (4)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (5)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (4)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (6)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (7)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (5)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (8)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (9)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (6)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (10)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (11)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (12)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (13)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (14)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (7)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (15)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (16)
+      - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (17)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (18)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (8)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (19)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (20)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (9)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (21)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (22)
-      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (23)
-      - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (10)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (11)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (12)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (24)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (13)
+      - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (3)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (25)
       - ğŸ‡³ğŸ‡¿NZæ–°è¥¿å…°ä¸¨yoyapai.com (4)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (14)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (26)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (15)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (27)
-      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
-      - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (16)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (2)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (17)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (28)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (18)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (19)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (29)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (30)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (20)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (31)
+      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (32)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (33)
-      - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (21)
+      - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (3)
+      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (2)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (22)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (34)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (35)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (36)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (23)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (24)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (35)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (25)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (37)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (26)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (36)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (37)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (27)
+      - ğŸ‡¹ğŸ‡¼TWå�°æ¹¾ä¸¨yoyapai.com (3)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (38)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (39)
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
-      - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (40)
       - ğŸ‡®ğŸ‡¹ITæ„�å¤§åˆ©ä¸¨yoyapai.com (28)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (41)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (40)
       - ğŸ‡­ğŸ‡ºHUåŒˆç‰™åˆ©ä¸¨yoyapai.com
       - ğŸ‡±ğŸ‡¹LTç«‹é™¶å®›ä¸¨yoyapai.com
       - FRæ³•åœ‹ä¸¨yoyapai.com
@@ -5434,7 +5553,7 @@ proxy-groups:
       - ğŸ‡«ğŸ‡·FRæ³•å›½ä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡·FRæ³•åœ‹ä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡·FRæ³•åœ‹ä¸¨yoyapai.com (2)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (42)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (41)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (2)
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (4)
@@ -5446,10 +5565,10 @@ proxy-groups:
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (4)
       - ğŸ‡ªğŸ‡ªEEçˆ±æ²™å°¼äºšä¸¨yoyapai.com
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (43)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (42)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (5)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (6)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (44)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (43)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (3)
       - ğŸ‡ºğŸ‡¸ USç¾�åœ‹ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸ USç¾�åœ‹ä¸¨yoyapai.com (2)
@@ -5473,9 +5592,9 @@ proxy-groups:
       - FRæ³•åœ‹ä¸¨yoyapai.com (6)
       - FRæ³•åœ‹ä¸¨yoyapai.com (7)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (11)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (3)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (4)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (5)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ç¯€é»�ä¸¨yoyapai.com
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ç¯€é»�ä¸¨yoyapai.com (2)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ç¯€é»�ä¸¨yoyapai.com
@@ -5505,43 +5624,49 @@ proxy-groups:
       - ğŸ‡¨ğŸ‡¦åŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦åŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
       - ğŸ‡ºğŸ‡¸ ç¾�åœ‹ä¸¨yoyapai.com
-      - ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
+      - ğŸ‡ºğŸ‡¸ç¾�åœ‹ä¸¨yoyapai.com
       - ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com
+      - ğŸ‡¸ğŸ‡ªç‘�å…¸ä¸¨yoyapai.com
+      - ğŸ‡°ğŸ‡¿å“ˆè–©å…‹æ–¯å�¦ä¸¨yoyapai.com
+      - ğŸ‡­ğŸ‡°é¦™æ¸¯ä¸¨yoyapai.com (2)
       - ğŸ‡¦ğŸ‡²äº�ç¾�å°¼äº�ä¸¨yoyapai.com
       - FRæ³•å›½ä¸¨yoyapai.com
       - ğŸ‡·ğŸ‡º RUä¿„ç½—æ–¯ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªå¾·å›½ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­æ³°å›½ä¸¨yoyapai.com
       - " ğŸ‡ªğŸ‡¸ ESè¥¿ç�­ç‰™ä¸¨yoyapai.com"
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (3)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (4)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡· IRä¼Šæœ—ä¸¨yoyapai.com
       - ğŸ‡ªğŸ‡ª EEä¸¨yoyapai.comçˆ±æ²™å°¼äºšä¸¨yoyapai.com
       - ğŸ‡¨ğŸ‡¿ æ�·å…‹ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­THæ³°åœ‹ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­ Thailandæ³°å›½ä¸¨yoyapai.com
       - â�“å…�è²»ç¯€é»�ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (45)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (44)
       - ğŸ—½ğŸ‡ºğŸ‡¸ç¾�åœ‹CloudFlareèŠ‚ç‚¹ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡·IRä¼Šæœ—ä¸¨yoyapai.com
       - ğŸ‡·ğŸ‡ºRUä¿„ç½—æ–¯ä¸¨yoyapai.com
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com (2)
       - ğŸ‡¹ğŸ‡­THæ³°å›½ä¸¨yoyapai.com
       - ğŸ‡©ğŸ‡ªDEå¾·åœ‹ä¸¨yoyapai.com
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (46)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (45)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (13)
       - ğŸ‡ºğŸ‡¸USç¾�åœ‹ä¸¨yoyapai.com (14)
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com (2)
       - ğŸ‡«ğŸ‡®FIèŠ¬å…°ä¸¨yoyapai.com (3)
       - ğŸ‡±ğŸ‡°LKæ–¯é‡Œå…°å�¡ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡­THæ³°å›½
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (47)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (46)
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (47)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (48)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (49)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (50)
       - ğŸ‡¬ğŸ‡§GBè‹±å›½ä¸¨yoyapai.com (3)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (8)
       - ğŸ‡ªğŸ‡ªEEçˆ±æ²™å°¼äºšä¸¨yoyapai.com (2)
@@ -5559,8 +5684,8 @@ proxy-groups:
       - ğŸ‡¸ğŸ‡¬ SGæ–°åŠ å�¡
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (2)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (3)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (6)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (7)
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
       - ç¾�åœ‹ä¸¨yoyapai.com (2)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ç¯€é»�ä¸¨yoyapai.com (6)
       - ğŸ‡ºğŸ‡¦çƒ�å…‹è˜­ä¸¨yoyapai.com
@@ -5573,48 +5698,54 @@ proxy-groups:
       - ğŸ‡¹ğŸ‡­THæ³°åœ‹ä¸¨yoyapai.com (2)
       - JPæ—¥æœ¬ä¸¨yoyapai.com
       - ğŸ‡¦ğŸ‡ª_é˜¿æ‹‰ä¼¯è�”å�ˆé…‹é•¿å›½ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (5)
+      - ğŸ‡¸ğŸ‡®æ–¯æ´›æ–‡å°¼äºšä¸¨yoyapai.com (2)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
       - ğŸ‡¹ğŸ‡­THæ³°å›½ä¸¨yoyapai.com (2)
       - ğŸ‡°ğŸ‡·KRéŸ©å›½ä¸¨yoyapai.com
       - ğŸ‡±ğŸ‡»LVæ‹‰è„±ç»´äºšä¸¨yoyapai.com
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (6)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
       - ğŸ‡¹ğŸ‡·TRåœŸè€³å…¶ä¸¨yoyapai.com
       - ğŸ‡®ğŸ‡³INå�°åº¦ä¸¨yoyapai.com
       - ğŸ‡³ğŸ‡´NOæŒªå¨�ä¸¨yoyapai.com
       - ğŸ‡¹ğŸ‡¼TWè‡ºç�£ä¸¨yoyapai.com
       - ğŸ‡°ğŸ‡·KRéŸ©åœ‹ä¸¨yoyapai.com
-      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (8)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com
       - ğŸ‡»ğŸ‡³VNè¶Šå�—ä¸¨yoyapai.com
-      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (2)
       - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (51)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (50)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ (2)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (51)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (52)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (53)
       - ğŸ‡³ğŸ‡±NLè�·å…°ä¸¨yoyapai.com (7)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (10)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (11)
       - ğŸ‡ºğŸ‡¸USç¾�å›½ä¸¨yoyapai.com (3)
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (53)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (54)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (55)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (56)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (57)
       - ğŸ‡®ğŸ‡±ILä»¥è‰²åˆ—ä¸¨yoyapai.com
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (8)
       - ğŸ‡¦ğŸ‡ªAEé˜¿è�”é…‹ä¸¨yoyapai.com
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (57)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (58)
-      - â�“æœªçŸ¥ä¸¨yoyapai.com (59)
       - ğŸ‡°ğŸ‡·KRéŸ©å›½
+      - â�“æœªçŸ¥ä¸¨yoyapai.com (59)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (60)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (61)
+      - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (9)
       - ğŸ‡­ğŸ‡°HKé¦™æ¸¯ä¸¨yoyapai.com (10)
-      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (7)
+      - ğŸ‡¨ğŸ‡¦CAåŠ æ‹¿å¤§ä¸¨yoyapai.com (9)
       - ğŸ‡©ğŸ‡ªDEå¾·å›½ä¸¨yoyapai.com (12)
+      - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com
       - ğŸ‡ªğŸ‡¸ESè¥¿ç�­ç‰™ä¸¨yoyapai.com (2)
       - â�“æœªçŸ¥ä¸¨yoyapai.com (62)
       - ğŸ‡¯ğŸ‡µJPæ—¥æœ¬ä¸¨yoyapai.com (4)
+      - ğŸ‡¸ğŸ‡¬SGæ–°åŠ å�¡ä¸¨yoyapai.com (3)
+      - ğŸ‡¸ğŸ‡¨SCå¡�èˆŒå°”ä¸¨yoyapai.com
       - â�“æœªçŸ¥ä¸¨yoyapai.com (63)
 rule-providers:
   LocalAreaNetwork:
